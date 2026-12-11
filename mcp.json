@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "whisper-transcriber": {
+      "url": "https://alpery-mcp-gateway.hojicha39.workers.dev/mcp/transcriber",
+      "headers": { "Authorization": "Bearer <YOUR_APIFY_TOKEN>" }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hojicha39/whisper-transcriber-srt-subtitles-mcp",
+  "title": "Whisper Transcriber & Subtitle Generator: SRT, VTT, Burn-In",
+  "description": "Open-source Whisper transcription of audio, video and podcast RSS to text, SRT/VTT and burned-in MP4",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/hojicha39/whisper-transcriber-srt-subtitles-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://hojicha39.github.io/whisper-transcriber-srt-subtitles-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alpery-mcp-gateway.hojicha39.workers.dev/mcp/transcriber"
+    }
+  ]
+}
