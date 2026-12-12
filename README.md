@@ -4,6 +4,8 @@
 [![MCP Remote](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue)](https://alpery-mcp-gateway.hojicha39.workers.dev/mcp/transcriber)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.hojicha39-6E56CF)](https://registry.modelcontextprotocol.io/v0/servers?search=whisper-transcriber-srt-subtitles-mcp)
 [![License: MIT](https://img.shields.io/badge/Docs%20License-MIT-yellow.svg)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hojicha39-whisper-transcriber-srt-subtitles-mcp-886408e8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hojicha39-whisper-transcriber-srt-subtitles-mcp-886408e8)
+
 
 A hosted remote **Model Context Protocol (MCP)** server that gives an AI agent one tool, `transcribe_media_subtitles`. Hand it a link to an audio or video file, or a podcast RSS feed, and it returns the transcript, timed segments and download links for SRT, WebVTT and TXT files. It can also add an English translation and an MP4 with the subtitles burned in.
 
